@@ -1,0 +1,36 @@
+{
+  "slides": [
+    {
+      "slide_number": 1,
+      "source": {
+        "file": "source.png",
+        "width_px": 1920,
+        "height_px": 1080
+      },
+      "elements": [
+        {
+          "id": "s01-title",
+          "parent_id": null,
+          "category": "text",
+          "bbox_px": [96, 72, 960, 90],
+          "z_index": 10,
+          "style": {
+            "fill_hex": null,
+            "stroke_hex": null,
+            "stroke_width_px": null,
+            "corner_radius_px": null,
+            "opacity": 1,
+            "font_family": "Microsoft YaHei",
+            "font_size_px": 48,
+            "font_weight": "bold",
+            "text_color_hex": "#16283A"
+          },
+          "text": "示例标题",
+          "editability": "native_text",
+          "confidence": "high",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
